@@ -2,6 +2,9 @@
 
 This Magento 2 module lets admins change key colors, button corners, and footer text on a Hyvä storefront.
 
+
+![Hyvä Smart Theme Admin Settings](docs/hyva-smart-theme-admin-settings.jpg)
+
 ## Requirements
 
 - Magento Open Source or Adobe Commerce 2.4.x
