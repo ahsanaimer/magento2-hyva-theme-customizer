@@ -3,6 +3,14 @@
   "description": "Customize header, footer, button colors, button corners, and page colors on Magento 2 Hyvä storefronts from Admin.",
   "type": "magento2-module",
   "version": "1.0.0",
+  "keywords": [
+    "magento2",
+    "adobe-commerce",
+    "hyva",
+    "hyva-theme",
+    "theme-customizer",
+    "magento2-module"
+  ],
   "license": [
     "MIT"
   ],
