@@ -1,0 +1,152 @@
+<?xml version="1.0"?>
+<config xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+        xsi:noNamespaceSchemaLocation="urn:magento:module:Magento_Config:etc/system_file.xsd">
+    <system>
+        <tab id="the_code_mechanics" translate="label" sortOrder="850">
+            <label>The Code Mechanics</label>
+        </tab>
+        <section id="tcm_smarthyvatheme" translate="label" sortOrder="850"
+                 showInDefault="1" showInWebsite="1" showInStore="1">
+            <label>Hyva Smart Theme</label>
+            <tab>the_code_mechanics</tab>
+            <resource>Magento_Config::config</resource>
+            <group id="general" translate="label" sortOrder="10"
+                   showInDefault="1" showInWebsite="1" showInStore="1">
+                <label>General</label>
+                <field id="enabled" translate="label" type="select" sortOrder="10"
+                       showInDefault="1" showInWebsite="1" showInStore="1">
+                    <label>Enable Module</label>
+                    <source_model>Magento\Config\Model\Config\Source\Yesno</source_model>
+                </field>
+            </group>
+            <group id="header" translate="label" sortOrder="20"
+                   showInDefault="1" showInWebsite="1" showInStore="1">
+                <label>Header</label>
+                <comment>To upload your store logo, go to Content &gt; Design &gt; Configuration &gt; Edit Store &gt; Header.</comment>
+                <field id="background_color" translate="label comment" type="text" sortOrder="10"
+                       showInDefault="1" showInWebsite="1" showInStore="1">
+                    <label>Background Color</label>
+                    <comment>Choose a color or enter a six-digit hex value, for example #FFFFFF.Leave color blank to keep the default styling</comment>
+                    <config_path>tcm_smarthyvatheme/colors/header</config_path>
+                    <frontend_model>TCM\SmartHyvaTheme\Block\Adminhtml\System\Config\Form\Field\ColorPicker</frontend_model>
+                    <backend_model>TCM\SmartHyvaTheme\Model\Config\Backend\Color</backend_model>
+                </field>
+                <field id="text_color" translate="label comment" type="text" sortOrder="20"
+                       showInDefault="1" showInWebsite="1" showInStore="1">
+                    <label>Text Color</label>
+                    <comment>Choose a color or enter a six-digit hex value, for example #222222.Leave color blank to keep the default styling</comment>
+                    <frontend_model>TCM\SmartHyvaTheme\Block\Adminhtml\System\Config\Form\Field\ColorPicker</frontend_model>
+                    <backend_model>TCM\SmartHyvaTheme\Model\Config\Backend\Color</backend_model>
+                </field>
+                <field id="icon_color" translate="label comment" type="text" sortOrder="30"
+                       showInDefault="1" showInWebsite="1" showInStore="1">
+                    <label>Icon Color</label>
+                    <comment>Choose a color or enter a six-digit hex value, for example #222222.Leave color blank to keep the default styling</comment>
+                    <frontend_model>TCM\SmartHyvaTheme\Block\Adminhtml\System\Config\Form\Field\ColorPicker</frontend_model>
+                    <backend_model>TCM\SmartHyvaTheme\Model\Config\Backend\Color</backend_model>
+                </field>
+            </group>
+            <group id="footer" translate="label" sortOrder="30"
+                   showInDefault="1" showInWebsite="1" showInStore="1">
+                <label>Footer</label>
+                <field id="background_color" translate="label comment" type="text" sortOrder="10"
+                       showInDefault="1" showInWebsite="1" showInStore="1">
+                    <label>Background Color</label>
+                    <comment>Choose a color or enter a six-digit hex value, for example #F5F5F5.Leave color blank to keep the default styling</comment>
+                    <config_path>tcm_smarthyvatheme/colors/footer</config_path>
+                    <frontend_model>TCM\SmartHyvaTheme\Block\Adminhtml\System\Config\Form\Field\ColorPicker</frontend_model>
+                    <backend_model>TCM\SmartHyvaTheme\Model\Config\Backend\Color</backend_model>
+                </field>
+                <field id="text_color" translate="label comment" type="text" sortOrder="20"
+                       showInDefault="1" showInWebsite="1" showInStore="1">
+                    <label>Text Color</label>
+                    <comment>Choose a color or enter a six-digit hex value, for example #222222.Leave color blank to keep the default styling</comment>
+                    <frontend_model>TCM\SmartHyvaTheme\Block\Adminhtml\System\Config\Form\Field\ColorPicker</frontend_model>
+                    <backend_model>TCM\SmartHyvaTheme\Model\Config\Backend\Color</backend_model>
+                </field>
+                <field id="link_color" translate="label comment" type="text" sortOrder="30"
+                       showInDefault="1" showInWebsite="1" showInStore="1">
+                    <label>Link Color</label>
+                    <comment>Choose a color or enter a six-digit hex value, for example #1F5E9C.Leave color blank to keep the default styling</comment>
+                    <frontend_model>TCM\SmartHyvaTheme\Block\Adminhtml\System\Config\Form\Field\ColorPicker</frontend_model>
+                    <backend_model>TCM\SmartHyvaTheme\Model\Config\Backend\Color</backend_model>
+                </field>
+
+                <field id="replace_copyright" translate="label comment" type="select" sortOrder="40"
+                    showInDefault="1" showInWebsite="1" showInStore="1">
+                    <label>Replace Hyva Footer Text</label>
+                    <comment>Removes the Hyva footer and copyright text and displays Magento default copyright text from Content > Design > Configuration > Footer > Copyright.</comment>
+                    <source_model>Magento\Config\Model\Config\Source\Yesno</source_model>
+                </field>
+
+            </group>
+            <group id="buttons" translate="label" sortOrder="40"
+                   showInDefault="1" showInWebsite="1" showInStore="1">
+                <label>Buttons &amp; Accents</label>
+                <field id="primary_button_color" translate="label comment" type="text" sortOrder="10"
+                       showInDefault="1" showInWebsite="1" showInStore="1">
+                    <label>Primary Button Color</label>
+                    <comment>Choose a color or enter a six-digit hex value, for example #222222. Leave color blank to keep the default styling</comment>
+                    <config_path>tcm_smarthyvatheme/colors/button</config_path>
+                    <frontend_model>TCM\SmartHyvaTheme\Block\Adminhtml\System\Config\Form\Field\ColorPicker</frontend_model>
+                    <backend_model>TCM\SmartHyvaTheme\Model\Config\Backend\Color</backend_model>
+                </field>
+                <field id="primary_button_text_color" translate="label comment" type="text" sortOrder="20"
+                       showInDefault="1" showInWebsite="1" showInStore="1">
+                    <label>Primary Button Text Color</label>
+                    <comment>Choose a color or enter a six-digit hex value, for example #FFFFFF. Leave color blank to keep the default styling</comment>
+                    <frontend_model>TCM\SmartHyvaTheme\Block\Adminhtml\System\Config\Form\Field\ColorPicker</frontend_model>
+                    <backend_model>TCM\SmartHyvaTheme\Model\Config\Backend\Color</backend_model>
+                </field>
+                <field id="secondary_button_color" translate="label comment" type="text" sortOrder="30"
+                       showInDefault="1" showInWebsite="1" showInStore="1">
+                    <label>Secondary Button Color</label>
+                    <comment>Choose a color or enter a six-digit hex value, for example #F5F5F5. Leave color blank to keep the default styling</comment>
+                    <frontend_model>TCM\SmartHyvaTheme\Block\Adminhtml\System\Config\Form\Field\ColorPicker</frontend_model>
+                    <backend_model>TCM\SmartHyvaTheme\Model\Config\Backend\Color</backend_model>
+                </field>
+
+                <field id="secondary_button_text_color" translate="label comment" type="text" sortOrder="35"
+                       showInDefault="1" showInWebsite="1" showInStore="1">
+                    <label>Secondary Button Text Color</label>
+                    <comment>Choose a color or enter a six-digit hex value, for example #222222. Leave color blank to keep the default styling</comment>
+                    <frontend_model>TCM\SmartHyvaTheme\Block\Adminhtml\System\Config\Form\Field\ColorPicker</frontend_model>
+                    <backend_model>TCM\SmartHyvaTheme\Model\Config\Backend\Color</backend_model>
+                </field>
+
+                <field id="corner_style" translate="label comment" type="select" sortOrder="40"
+                       showInDefault="1" showInWebsite="1" showInStore="1">
+                    <label>Button Corner Style</label>
+                    <comment>Choose square, softly rounded, or pill-shaped button corners. Leave blank to keep the default styling</comment>
+                    <source_model>TCM\SmartHyvaTheme\Model\Config\Source\ButtonCornerStyle</source_model>
+                    <backend_model>TCM\SmartHyvaTheme\Model\Config\Backend\ButtonCornerStyle</backend_model>
+                </field>
+            </group>
+            <group id="page" translate="label" sortOrder="50"
+                   showInDefault="1" showInWebsite="1" showInStore="1">
+                <label>Page &amp; Typography</label>
+                <field id="background_color" translate="label comment" type="text" sortOrder="10"
+                       showInDefault="1" showInWebsite="1" showInStore="1">
+                    <label>Page Background Color</label>
+                    <comment>Choose a color or enter a six-digit hex value, for example #FFFFFF.Leave color blank to keep the default styling</comment>
+                    <frontend_model>TCM\SmartHyvaTheme\Block\Adminhtml\System\Config\Form\Field\ColorPicker</frontend_model>
+                    <backend_model>TCM\SmartHyvaTheme\Model\Config\Backend\Color</backend_model>
+                </field>
+                <field id="content_link_color" translate="label comment" type="text" sortOrder="20"
+                       showInDefault="1" showInWebsite="1" showInStore="1">
+                    <label>Content Link Color</label>
+                    <comment>Choose a color or enter a six-digit hex value, for example #1F5E9C. Leave color blank to keep the default styling</comment>
+                    <frontend_model>TCM\SmartHyvaTheme\Block\Adminhtml\System\Config\Form\Field\ColorPicker</frontend_model>
+                    <backend_model>TCM\SmartHyvaTheme\Model\Config\Backend\Color</backend_model>
+                </field>
+            </group>
+
+            <group id="about" translate="label" sortOrder="900"
+                showInDefault="1" showInWebsite="1" showInStore="1">
+                <label>About &amp; Custom Hyva Development</label>
+                <frontend_model>TCM\SmartHyvaTheme\Block\Adminhtml\System\Config\Fieldset\Info</frontend_model>
+            </group>
+
+        </section>
+    </system>
+</config>

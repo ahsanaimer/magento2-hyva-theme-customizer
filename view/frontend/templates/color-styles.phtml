@@ -1,0 +1,8 @@
+<?php
+/** @var \TCM\SmartHyvaTheme\Block\ColorStyles $block */
+$styles = $block->getStyles();
+?>
+<?php if ($styles !== ''): ?>
+    <?php // The secure renderer adds the CSP nonce required for this inline stylesheet. ?>
+    <?= /* @noEscape */ $secureRenderer->renderTag('style', [], $styles, false) ?>
+<?php endif; ?>

@@ -1,0 +1,14 @@
+<div class="bg-gray-100 border-t border-gray-300 pb-16">
+    <div class="container py-8">
+        <div class="flex flex-wrap gap-y-16">
+            <?php foreach ($block->getChildNames() as $childName): ?>
+                <?= $childName !== 'footer-copyright' ? $block->getBlockHtml($childName) : '' ?>
+            <?php endforeach; ?>
+        </div>
+    </div>
+    <div class="bg-surface border-t border-b border-gray-300">
+        <div class="container py-6 flex items-center sm:flex-row flex-col">
+            <p><?= $block->getChildHtml('copyright') ?></p>
+        </div>
+    </div>
+</div>
